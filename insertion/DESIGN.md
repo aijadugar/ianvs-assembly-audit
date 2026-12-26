@@ -1,3 +1,7 @@
+# Design notes
+
+## How this grew
+
 I started by reproducing the deformable assembly example in KubeEdge Ianvs. Its success score didn't depend on what the robot did, so I ended up building a small test where it does.
 
 | Step | What I did | What came out of it |
