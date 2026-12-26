@@ -38,6 +38,8 @@ The notebook builds its own Python 3.9 environment, because the example's pinned
 | Assembly success | 0.00% (0 of 30 processed frames) |
 | Combined score | 79.88% |
 
+These are not performance numbers. The findings below explain why.
+
 ### What I found
 
 1. **Every test image is also a training image** (150 of 150).
@@ -84,6 +86,10 @@ This is **not** a validated deformation measure. Boxes include background, and t
 - Correct the results in the example's README.
 - Restrict the plane fit to segmentation masks, then test whether it changes when a part really bends.
 - Record several episodes per part, so generalisation can be tested.
+
+## Insertion benchmark
+
+A small MuJoCo benchmark in [`insertion/`](insertion/DESIGN.md), where success depends on what the robot does. First result: searching for the slot helps a lot, but using force did no better than searching blindly. It runs on CPU and is separate from the Ianvs example.
 
 ## Credits
 
